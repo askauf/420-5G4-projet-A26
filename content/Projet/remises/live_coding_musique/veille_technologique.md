@@ -5,17 +5,21 @@ weight = 1
   author = 'Anne-Sophie Kauffmann'
 +++
 
-## Premiers prompts et réponse avec un llm
+## Premier prompt et réponse avec un llm
 
-Modèle : Claude | Version : Sonnet 5.5 | Effort : Medium
+**Modèle et version** : Claude | Sonnet 5.5 | Medium
+
+### Premier prompt
 
 Quels sont les principaux outils et langages utilisés pour faire du live coding audio et visuel? Quels sont les avantages et les limites de chaque approche? Comment le live coding audio et visuel ont évolué depuis ces dernières années?
 
+### Première réponse avec un llm
+
 #### Live coding audio et visuel : outils, forces et limites
 
-### 1. Les principaux outils
+##### 1. Les principaux outils
 
-### Audio
+###### Audio
 
 | Outil | Langage / paradigme | Particularité |
 |---|---|---|
@@ -30,7 +34,7 @@ Quels sont les principaux outils et langages utilisés pour faire du live coding
 | **Pure Data / Max** | Patching visuel | Modifiable en direct, mais pas du « code textuel » |
 | **FoxDot, Overtone, Extempore** | Python, Clojure, xtlang | Historiquement importants, moins maintenus aujourd'hui |
 
-### Visuel
+###### Visuel
 
 | Outil | Approche | Particularité |
 |---|---|---|
@@ -40,11 +44,11 @@ Quels sont les principaux outils et langages utilisés pour faire du live coding
 | **TouchDesigner, Cables.gl** | Nœuds visuels | Puissants pour les installations, moins « codés » |
 | **Punctual, Fluxus** | Langages dédiés | Plus niche, mais expressifs |
 
-### Environnements collaboratifs
+###### Environnements collaboratifs
 
 Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un mélange de langages (Tidal, Hydra, Punctual, etc.).
 
-## 2. Avantages et limites par approche
+##### 2. Avantages et limites par approche
 
 **Langages de patterns (Tidal, Strudel)**
 - *Avantages :* très expressifs pour le rythme et la structure, écriture concise, forte communauté.
@@ -70,7 +74,7 @@ Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un m
 - *Avantages :* rendu GPU très performant, esthétique unique, compétitions de live shader coding.
 - *Limites :* demande des bases mathématiques et graphiques, débogage difficile en direct.
 
-## 3. Évolution récente
+##### 3. Évolution récente
 
 1. **Fondations (années 2000)** : naissance de TOPLAP en 2004, avec ChucK, SuperCollider et Impromptu. Le live coding est surtout une pratique de chercheurs et d'artistes-programmeurs.
 2. **Algorave et communautarisation (2010+)** : le mouvement Algorave (vers 2012) fait sortir le live coding de la sphère académique vers les clubs. TidalCycles et Sonic Pi se démocratisent.
@@ -81,7 +85,7 @@ Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un m
 7. **Interopérabilité** : l'usage de MIDI/OSC permet de relier le live coding à des DAW, des synthétiseurs matériels et des logiciels de VJing.
 8. **Tendances actuelles** : portages de Tidal dans d'autres langages (Strudel, Vortex), réflexions sur une nouvelle génération de Tidal, expérimentations autour de l'assistance par IA (génération de code, co-improvisation), et débats sur la lisibilité, l'accessibilité et la durabilité des outils.
 
-## Sources
+##### Sources
 
 **Outils**
 - Tidal : [Wikipédia](https://en.wikipedia.org/wiki/TidalCycles), [dépôt officiel](https://github.com/tidalcycles/Tidal/)
@@ -112,6 +116,7 @@ Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un m
 - IA : [Live Coder in the Loop](https://zenodo.org/records/17306276), [Multi-Agent Swarm Syntax (NIME 2026)](https://nime.org/proc/nime2026_171/)
 
 ## Audit des citations 
+
 Les définitions et les dates reprennent les articles originaux tandis que la section « Évolution » et plusieurs des avantages et/ou limites sont des extrapolations des faits. Donc, ils ne proviennent pas réellement des sources. Claude affirme lui-même ne pas avoir pu sourcer des points provenant de sa réponse, il dit plutôt que ceux-ci rélèvent de son jugement ou de ses connaissances générales :
 
 - les limites du patching visuel (Pd, Max) : versionnage, lisibilité pour le public ;
@@ -123,6 +128,7 @@ Les définitions et les dates reprennent les articles originaux tandis que la se
 - l'affirmation « TOPLAP en 2004 avec ChucK, SuperCollider et Impromptu », dont seule la date de fondation et son contexte (Hambourg) sont confirmés.
 
 ## Comparaison méthodologique 
+
 La synthèse produite par un LLM diffère d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle par :
 
 - Rapidité : recherches en quelques secondes
@@ -134,7 +140,6 @@ En revanche, cette méthode simplifie les aspects techniques et manque parfois d
 - Avis d'un second modèle : utile pour se rattraper sur les aspects négligés, remettre en question ou réévaluer les avantages et les limites techniques
 
 ## Source pivot 
-Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
 
 Une bonne ressource pivot pour recouper et approfondir l'ensemble de la synthèse (outils audio, visuels, historique et écosystème) est le répertoire communautaire **TOPLAP `awesome-livecoding**` (maintenant hébergé sur Codeberg via `codeberg.org/toplap/awesome-livecoding`, après avoir été archivé sur GitHub), complété par le portail **TOPLAP (`blog.toplap.org`)**.
 
@@ -142,6 +147,7 @@ Une bonne ressource pivot pour recouper et approfondir l'ensemble de la synthès
 * **Usage pratique :** il permet de vérifier rapidement si un outil mentionné par le LLM est toujours actif, de repérer les alternatives modernes (comme Strudel ou Hydra) et de consulter des références académiques ou techniques plus poussées.
 
 ## Le corpus pour les notes de cours 
+
 Voici une sélection de sources primaires (documentations officielles, articles fondateurs et dépôts de référence) faciles à exploiter dans des notes de cours, avec les raisons de leur choix :
 
 | Source | Type | Raisons |
@@ -168,7 +174,7 @@ Voici une sélection de sources primaires (documentations officielles, articles 
 
 ## Quelques sources réseaux sociaux / chaînes YouTube
 
-Pour observer l'activité réelle de la communauté, les performances en direct et les discussions autour des outils (au-delà des pages marketing ou des vitrines commerciales), ces espaces sont particulièrement révélateurs :
+Pour observer l'activitéde la communauté, les performances et les discussions autour des outils, ces chaînes sont de bons indicateurs de l'état de la communauté et des avancements de la technologie :
 
 * **Chaînes et vidéos sur YouTube :** démonstrations et performances de live coding faites avec Strudel. Présentant les actions réelles portées pendant du live coding, comment écrire et faire évoluer le code en temps réel. 
 
