@@ -7,16 +7,11 @@ weight = 1
 
 ## Premiers prompts et réponse avec un llm
 
-Modèle : Claude<br>
-Version : Sonnet 5.5<br> 
-Effort : Medium<br>
-Date : 30/11/2026<br>
+Modèle : Claude | Version : Sonnet 5.5 | Effort : Medium
 
 Quels sont les principaux outils et langages utilisés pour faire du live coding audio et visuel? Quels sont les avantages et les limites de chaque approche? Comment le live coding audio et visuel ont évolué depuis ces dernières années?
 
 #### Live coding audio et visuel : outils, forces et limites
-
-Voici un panorama, basé sur mes connaissances jusqu'à mi-2026. Certains projets évoluent vite, donc vérifiez l'état actuel de ceux qui vous intéressent.
 
 ### 1. Les principaux outils
 
@@ -117,7 +112,7 @@ Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un m
 - IA : [Live Coder in the Loop](https://zenodo.org/records/17306276), [Multi-Agent Swarm Syntax (NIME 2026)](https://nime.org/proc/nime2026_171/)
 
 ## Audit des citations 
-Les définitions et les dates reprennent fidèlement les articles originaux tandis que la section « Évolution » et plusieurs des avantages et/ou limites sont des extrapolations des faits. Donc, ils ne proviennent pas réellement des sources. Claude affirme ne pas avoir pu sourcer des points provenant de sa réponse, il dit plutôt que ceux-ci rélèvent de son jugement ou de ses connaissances générales :
+Les définitions et les dates reprennent les articles originaux tandis que la section « Évolution » et plusieurs des avantages et/ou limites sont des extrapolations des faits. Donc, ils ne proviennent pas réellement des sources. Claude affirme lui-même ne pas avoir pu sourcer des points provenant de sa réponse, il dit plutôt que ceux-ci rélèvent de son jugement ou de ses connaissances générales :
 
 - les limites du patching visuel (Pd, Max) : versionnage, lisibilité pour le public ;
 - la latence audio variable des navigateurs ;
@@ -139,6 +134,8 @@ En revanche, cette méthode simplifie les aspects techniques et manque parfois d
 - Avis d'un second modèle : utile pour se rattraper sur les aspects négligés, remettre en question ou réévaluer les avantages et les limites techniques
 
 ## Source pivot 
+Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+
 Une bonne ressource pivot pour recouper et approfondir l'ensemble de la synthèse (outils audio, visuels, historique et écosystème) est le répertoire communautaire **TOPLAP `awesome-livecoding**` (maintenant hébergé sur Codeberg via `codeberg.org/toplap/awesome-livecoding`, après avoir été archivé sur GitHub), complété par le portail **TOPLAP (`blog.toplap.org`)**.
 
 * **Pourquoi c'est pertinent comme point d'ancrage :** plutôt que de se limiter à un seul outil, ce répertoire regroupe les langages audio, les environnements visuels, les outils collaboratifs et les liens vers la documentation officielle de chaque projet.
