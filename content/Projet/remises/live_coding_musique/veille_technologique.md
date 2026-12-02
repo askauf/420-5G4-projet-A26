@@ -131,9 +131,42 @@ En revanche, cette méthode simplifie les aspects techniques et manque parfois d
 - Avis d'un second modèle : utile pour se rattraper sur les aspects négligés, remettre en question ou réévaluer les avantages et les limites techniques
 
 ## Source pivot 
-Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+Une bonne ressource pivot pour recouper et approfondir l'ensemble de la synthèse (outils audio, visuels, historique et écosystème) est le répertoire communautaire **TOPLAP `awesome-livecoding**` (maintenant hébergé sur Codeberg via `codeberg.org/toplap/awesome-livecoding`, après avoir été archivé sur GitHub), complété par le portail **TOPLAP (`blog.toplap.org`)**.
+
+* **Pourquoi c'est pertinent comme point d'ancrage :** plutôt que de se limiter à un seul outil, ce répertoire regroupe les langages audio, les environnements visuels, les outils collaboratifs et les liens vers la documentation officielle de chaque projet.
+* **Usage pratique :** il permet de vérifier rapidement si un outil mentionné par le LLM est toujours actif, de repérer les alternatives modernes (comme Strudel ou Hydra) et de consulter des références académiques ou techniques plus poussées.
 
 ## Le corpus pour les notes de cours 
-Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
+Voici une sélection de sources primaires (documentations officielles, articles fondateurs et dépôts de référence) faciles à exploiter dans des notes de cours, avec les raisons de leur choix :
+
+| Source | Type | Raisons |
+|---|---|---|
+| [TidalCycles (site officiel)](https://tidalcycles.org) | Documentation | Référence de l'outil, avec un guide pour débuter |
+| [Strudel (site officiel)](https://strudel.cc) | Documentation | Version de Tidal pour le navigateur |
+| [Roos et McLean, Strudel (ICLC 2023)](https://zenodo.org/records/7842142/files/mclean_roos_strudel.pdf) | Article | Écrit par les auteurs, explique les choix techniques |
+| [Sonic Pi, ressources](https://sonic-pi.net/learn.html) | Documentation | Page officielle pour apprendre |
+| [Sonic Pi, Live Coding Education](https://sonic-pi.net/files/articles/Live-Coding-Education.pdf) | Article du créateur | Explique pourquoi l'outil est volontairement simple |
+| [SuperCollider (site officiel)](https://supercollider.github.io/) | Documentation | Référence du moteur audio |
+| [Thèse de Ge Wang sur ChucK](https://purl.stanford.edu/jv545yc8727) | Thèse | Source primaire sur le langage |
+| [Orca (dépôt officiel)](https://github.com/hundredrabbits/Orca-c) | Dépôt | Précise ce qu'Orca fait et ne fait pas |
+| [Gibber (Roberts et al.)](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf) | Article | Documente les choix de conception du système |
+| [Hydra (documentation)](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md) | Documentation | Référence du visuel dans le navigateur |
+| [Bonzomatic (dépôt officiel)](https://github.com/Gargaj/Bonzomatic) | Dépôt | Outil utilisé dans les concours de shaders |
+| [TouchDesigner (guide officiel)](https://derivative.ca/UserGuide/TouchDesigner) | Documentation | Définit la programmation visuelle par nœuds |
+| [Estuary (WAC 2022)](https://zenodo.org/records/6767377/files/WAC_2022_paper_41%20(1).pdf) | Article | Explique comment jouer à plusieurs dans un navigateur |
+| [Ward et al. (2004)](https://zenodo.org/record/7139247) | Article fondateur | Texte d'origine de TOPLAP |
+
+**Pourquoi ces choix :**
+- Chaque outil est documenté par sa propre source officielle ou par ses créateurs, ce qui limite les erreurs d'interprétation.
+- Les articles de recherche (ICLC, NIME) donnent un recul que les sites officiels n'offrent pas.
+- Ne sont pas des pages Wikipedia et/ou des articles qui offrent habituellement une vue générale sur les sujets mentionnés, ils ne sont pas des sources primaires. 
 
 ## Quelques sources réseaux sociaux / chaînes YouTube
+
+Pour observer l'activité réelle de la communauté, les performances en direct et les discussions autour des outils (au-delà des pages marketing ou des vitrines commerciales), ces espaces sont particulièrement révélateurs :
+
+* **Chaînes et vidéos sur YouTube :** démonstrations et performances de live coding faites avec Strudel. Présentant les actions réelles portées pendant du live coding, comment écrire et faire évoluer le code en temps réel. 
+
+  * **Eulerroom** ([youtube.com/@eulerroom](https://www.youtube.com/@eulerroom)) : diffuse des marathons et des showcases de live coding. Présente une diversité de pratiques, de setups (audio, visuel et hybride) et une portée internationale de la pratique.
+  * **Switch Angel** ([youtube.com/@Switch-Angel](https://www.youtube.com/@Switch-Angel)) : musicienne, ingénieure logicielle, contributrice principale et mainteneuse de Strudel. Joue de la musique pop-electro en direct par le code (live coding music) ([WebExpo](https://webexpo.net/prague2026/sessions/patterns-for-restarting-the-world/)). Présente des vidéos éducatives sur « comment faire du live coding avec Strudel? ». Étant à la fois performeuse et développeuse de l'outil, elle constitue une source pertinente pour suivre l'évolution de Strudel.
+  * **DJ_Dave** ([youtube.com/@dj_dave____](https://www.youtube.com/@dj_dave____)) : artiste qui utilise Strudel pour faire de la musique et qui cherche des façons créatives de présenter le code visuellement. Il a composé un morceau avec Switch Angel, « Always Learning » ([WBOI, octobre 2026](https://www.wboi.org/2026-10-05/dj-daves-hardcore-software-is-code-you-can-dance-to)).
