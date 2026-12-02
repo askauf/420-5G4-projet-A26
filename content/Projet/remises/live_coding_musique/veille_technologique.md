@@ -7,10 +7,10 @@ weight = 1
 
 ## Premiers prompts et réponse avec un llm
 
-Modèle : Claude 
-Version : Sonnet 5.5 
-Effort : Medium
-Date : 30/11/2026
+Modèle : Claude<br>
+Version : Sonnet 5.5<br> 
+Effort : Medium<br>
+Date : 30/11/2026<br>
 
 Quels sont les principaux outils et langages utilisés pour faire du live coding audio et visuel? Quels sont les avantages et les limites de chaque approche? Comment le live coding audio et visuel ont évolué depuis ces dernières années?
 
@@ -117,7 +117,15 @@ Estuary et Flok permettent de jouer à plusieurs, souvent à distance, avec un m
 - IA : [Live Coder in the Loop](https://zenodo.org/records/17306276), [Multi-Agent Swarm Syntax (NIME 2026)](https://nime.org/proc/nime2026_171/)
 
 ## Audit des citations 
-Les définitions et les dates reprennent fidèlement les articles originaux tandis que la section « Évolution » et plusieurs des avantages et/ou limites sont des extrapolations des faits. Donc, ils ne proviennent pas réellement des sources.
+Les définitions et les dates reprennent fidèlement les articles originaux tandis que la section « Évolution » et plusieurs des avantages et/ou limites sont des extrapolations des faits. Donc, ils ne proviennent pas réellement des sources. Claude affirme ne pas avoir pu sourcer des points provenant de sa réponse, il dit plutôt que ceux-ci rélèvent de son jugement ou de ses connaissances générales :
+
+- les limites du patching visuel (Pd, Max) : versionnage, lisibilité pour le public ;
+- la latence audio variable des navigateurs ;
+- la difficulté de débogage des shaders en direct ;
+- le caractère « déroutant » de la pensée en motifs ;
+- le rôle de WebGPU ;
+- le statut « moins maintenu » de FoxDot, Overtone et Extempore ;
+- l'affirmation « TOPLAP en 2004 avec ChucK, SuperCollider et Impromptu », dont seule la date de fondation et son contexte (Hambourg) sont confirmés.
 
 ## Comparaison méthodologique 
 La synthèse produite par un LLM diffère d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle par :
