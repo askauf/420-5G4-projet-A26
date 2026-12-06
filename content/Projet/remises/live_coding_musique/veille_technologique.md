@@ -139,12 +139,9 @@ En revanche, cette méthode simplifie les aspects techniques et manque parfois d
 - Recherche manuelle directe : permet de vérifier l'état réel d'un projet et de ne pas s'en tenir à des conclusions hâtives
 - Avis d'un second modèle : utile pour se rattraper sur les aspects négligés, remettre en question ou réévaluer les avantages et les limites techniques
 
-## Source pivot 
+## Source pivot
 
-Une bonne ressource pivot pour recouper et approfondir l'ensemble de la synthèse (outils audio, visuels, historique et écosystème) est le répertoire communautaire **TOPLAP `awesome-livecoding**` (maintenant hébergé sur Codeberg via `codeberg.org/toplap/awesome-livecoding`, après avoir été archivé sur GitHub), complété par le portail **TOPLAP (`blog.toplap.org`)**.
-
-* **Pourquoi c'est pertinent comme point d'ancrage :** plutôt que de se limiter à un seul outil, ce répertoire regroupe les langages audio, les environnements visuels, les outils collaboratifs et les liens vers la documentation officielle de chaque projet.
-* **Usage pratique :** il permet de vérifier rapidement si un outil mentionné par le LLM est toujours actif, de repérer les alternatives modernes (comme Strudel ou Hydra) et de consulter des références académiques ou techniques plus poussées.
+Pour bâtir les notes de cours, trois ressources pivots seront utilisées. Le répertoire [awesome-livecoding de TOPLAP](https://codeberg.org/toplap/awesome-livecoding#languages) classe les langages et outils par plateforme, usage (audio ou visuel) et état du projet. Il servira pour l'**introduction**, pour **choisir un outil**, pour les **limites et enjeux** (projets inactifs) et pour la **conclusion**, aux liens vers des vidéos, lectures et conférences. La page [Getting Started de Strudel](https://strudel.cc/workshop/getting-started/) présentera l'outil comme une version JavaScript de TidalCycles qui fonctionne dans le navigateur. Elle fournira la base de la section **audio**, des **concepts clés** (patterns, cycles, mini-notation) et des **cas d'utilisation** (jouer en direct, composer, enseigner, relier à du MIDI ou de l'OSC). La section [learning d'Hydra](https://hydra.ojack.xyz/docs/docs/learning/) couvrira le **visuel** (sources, transformations, mélange, modulation, interactivité) et complètera les concepts clés côté image.
 
 ## Le corpus pour les notes de cours 
 
