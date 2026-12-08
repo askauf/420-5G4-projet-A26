@@ -9,7 +9,7 @@ weight = 2
 
 ### Qu’est-ce que le live coding?
 
-Le live coding (aussi appelé « programmation à la volée », « programmation juste-à-temps » ou « programmation conversationnelle ») est une forme d’art et une technique de créativité centrée sur l’écriture de code source et de l’utilisation de la programmation interactive dans une façon dite « improvisée ». [source](https://codeberg.org/toplap/awesome-livecoding#what-is-live-coding)
+Le live coding (aussi appelé « programmation à la volée », « programmation juste-à-temps » ou « programmation conversationnelle ») est une forme d’art et une technique de créativité centrée sur l’écriture de code source et de l’utilisation de la programmation interactive dans une façon dite « improvisée ». 
 
 ### Pourquoi s’y intéresser quand on est développeur?
 
@@ -30,9 +30,9 @@ Un modèle couramment utilisé dans le live coding en 3 étapes est :
 1.	Je fais, où l'enseignant présente le code et son raisonnement
 2.	Nous faisons, où on guide en les étudiants à coder
 3.	Vous faites, où la pratique se fait de façon autonome ou en petits groupes
-Ce modèle permet pour les étudiants de transitionner vers un mode d’apprentissage actif plutôt que de n’être que performatif. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
+Ce modèle permet pour les étudiants de transitionner vers un mode d’apprentissage actif plutôt que de n’être que performatif. 
 
-En programmation, le live coding permet aux étudiants moins expérimentés de gagner plus de confiance en eux et en leurs compétences puisqu’ils peuvent voir que quiconque qui écrit du code ne l’a pas toujours du premier coup et que les erreurs sont inévitables. La possibilité d’essayer et de « jouer » avec de nouveaux environnements et outils est un atout pour les étudiants. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding-computer-science/)
+En programmation, le live coding permet aux étudiants moins expérimentés de gagner plus de confiance en eux et en leurs compétences puisqu’ils peuvent voir que quiconque qui écrit du code ne l’a pas toujours du premier coup et que les erreurs sont inévitables. La possibilité d’essayer et de « jouer » avec de nouveaux environnements et outils est un atout pour les étudiants. 
 
 ### Un exemple en quelques lignes de code?
 
@@ -90,25 +90,25 @@ Tidal et Strudel utilisent la même approche (des patterns qui se répètent de 
 Les différences principales :
 - Effets : plusieurs effets de SuperDirt ont été reproduits dans Strudel grâce à l'API Web Audio
 - Échantillons (samples) : le sampler de Strudel ne fait qu'une partie que celui de SuperDirt et les sons sont chargés à partir de l’URL plutôt que depuis l'ordinateur
-- Tempo : 1 cycle par seconde dans Strudel correspond à 0,5625 cycle par seconde dans Tidal [source](https://strudel.cc/learn/strudel-vs-tidal)
+- Tempo : 1 cycle par seconde dans Strudel correspond à 0,5625 cycle par seconde dans Tidal 
 
 ### Les autres outils
 
 - Sonic Pi : basé sur le langage de programmation Ruby, il est facile d’utilisation, de compréhension et d’enseignement 
 - ChucK : permet un contrôle précis du temps, il est utile pour la recherche et la création d’instruments
-- Orca : placement de lettres sur une grille 2D en remplacement de l’écriture du code, il envoie du MIDI ou de l’OSC vers un autre outil puisqu’il ne produit pas de son en tant que tel [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
+- Orca : placement de lettres sur une grille 2D en remplacement de l’écriture du code, il envoie du MIDI ou de l’OSC vers un autre outil puisqu’il ne produit pas de son en tant que tel 
 
 ### Hydra
 
-Hydra est un synthétiseur vidéo et un environnement de programmation qui s’exécute directement dans le navigateur. Il est gratuit et open source permettant aux débutants et aux experts de l’utiliser librement. Hydra est écrit en JavaScript et compile le code en arrière-plan avec WebGL. Sa syntaxe est inspirée par la synthèse modulaire analogique, où la suite d’un ensemble de transformations donne un résultat visuel valide. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md) 
+Hydra est un synthétiseur vidéo et un environnement de programmation qui s’exécute directement dans le navigateur. Il est gratuit et open source permettant aux débutants et aux experts de l’utiliser librement. Hydra est écrit en JavaScript et compile le code en arrière-plan avec WebGL. Sa syntaxe est inspirée par la synthèse modulaire analogique, où la suite d’un ensemble de transformations donne un résultat visuel valide. 
 
-Hydra utilise plusieurs tampons d'image (framebuffers) pour permettre de façon dynamique le mélange, la composition et la collaboration entre différents navigateurs afin de diffuser de visuels en temps réel (streaming). [source](https://github.com/ojack/hydra-sync)
+Hydra utilise plusieurs tampons d'image (framebuffers) pour permettre de façon dynamique le mélange, la composition et la collaboration entre différents navigateurs afin de diffuser de visuels en temps réel (streaming). 
 
 ### Shaders GLSL
 
 #### Benzomatic
 
-Benzomatic est un outil de programmation permettant d’écrire un fragment/pixel shader en 2D pendant qu’il s’exécute en arrière-plan. [source](https://github.com/Gargaj/Bonzomatic)
+Benzomatic est un outil de programmation permettant d’écrire un fragment/pixel shader en 2D pendant qu’il s’exécute en arrière-plan. 
 
 Sa plateforme permet l’écriture et la visualisation de shaders en temps réel afin de permettre aux artistes et aux développeurs de créer des visuels captivants. Il supporte aussi plusieurs langages et plateformes de shading ce qui en fait un outil polyvalent. 
 
@@ -122,19 +122,19 @@ Bonzomatic comprend plusieurs fonctionnalités :
 - Les paramètres de l’éditeur personnalisables, incluant la coloration syntaxique et les thèmes
 - La prise en charge de diverses résolutions et proportions s’adaptant à différents écrans
 - Le code open-source sous licence permissive favorisant les contributions de la communauté
-- Le soutient de la communauté active [source](http://sourceforge.net/projects/bonzomatic.mirror/)
+- Le soutient de la communauté active
 
 #### TouchDesigner
 
-TouchDesigner est un logiciel permettant la création d’applications interactives 2D et 3D. Lors de la création d’applications, il permet aux utilisateurs et/ou aux développeurs une grande liberté puisque le logiciel ne demande pas de programmer d’une façon « conventionnelle » et, repose sur son interface utilisateur et ses scripts légers. Aussi, puisque TouchDesigner n’est pas strictement orienté-objet, il permet d’expérimenter et de faire du prototypage rapidement. TouchDesigner fonctionne en combinant la création et la performance en direct afin de permettre de modifier un projet pendant qu’il est en cours d’exécution. [source](https://derivative.ca/UserGuide/TouchDesigner)
+TouchDesigner est un logiciel permettant la création d’applications interactives 2D et 3D. Lors de la création d’applications, il permet aux utilisateurs et/ou aux développeurs une grande liberté puisque le logiciel ne demande pas de programmer d’une façon « conventionnelle » et, repose sur son interface utilisateur et ses scripts légers. Aussi, puisque TouchDesigner n’est pas strictement orienté-objet, il permet d’expérimenter et de faire du prototypage rapidement. TouchDesigner fonctionne en combinant la création et la performance en direct afin de permettre de modifier un projet pendant qu’il est en cours d’exécution. 
 
 ### Cable.gl
 
-Cable.gl est un outil permettant de créer du contenu interactif avec une interface facile d’utilisation et un compte-rendu des résultats en temps réel, il permet un prototypage rapide et des ajustements immédiats. L’utilisation de Cable.gl est comparable à la faciliter de faire un sac de nœuds, il est très facile de créer un sac plein de nœuds par accident. Pour créer un visuel, la connexion à l’aide de câbles virtuels entre un ensemble d’opérateurs comme des fonctions mathématiques, des formes et du matériel est nécessaire. [source](https://cables.gl/docs/docs)
+Cable.gl est un outil permettant de créer du contenu interactif avec une interface facile d’utilisation et un compte-rendu des résultats en temps réel, il permet un prototypage rapide et des ajustements immédiats. L’utilisation de Cable.gl est comparable à la faciliter de faire un sac de nœuds, il est très facile de créer un sac plein de nœuds par accident. Pour créer un visuel, la connexion à l’aide de câbles virtuels entre un ensemble d’opérateurs comme des fonctions mathématiques, des formes et du matériel est nécessaire. 
 
 ## Choisir un outil
 
-Le bon outil dépend de trois choses : ce qu'on veut produire (son, image ou les deux), le temps qu'on veut consacrer à l'installation et à l'apprentissage, et le contexte (seul, en classe et/ou sur scène). Aussi, le répertoire « awesome-livecoding de TOPLAP » permet de vérifier si un projet est toujours actif avant de s’y lancer. [source](https://codeberg.org/toplap/awesome-livecoding#languages)
+Le bon outil dépend de trois choses : ce qu'on veut produire (son, image ou les deux), le temps qu'on veut consacrer à l'installation et à l'apprentissage, et le contexte (seul, en classe et/ou sur scène). Aussi, le répertoire « awesome-livecoding de TOPLAP » permet de vérifier si un projet est toujours actif avant de s’y lancer. 
 
 | Domaine | Outil | Installation | Courbe d'apprentissage | Public visé |
 |---|---|---|---|---|
@@ -163,50 +163,56 @@ Le live coding peut se trouver dans quatre cas d'utilisation : la création audi
 | Projet Collaboratif | Plusieurs personnes codent dans une session partagée (parfois à distance) | Estuary (ensembles, depuis 2015), Flok | Estuary / Flok |
 | Performance (algorave) | Musique codée en direct pour un public qui danse, code visible à l'écran | Premier algorave (17/03/2012), livestream de 24 h pour les 10 ans à Londres | TidalCycles, Strudel |
 
-
-| Cas d'utilisation | Source #1 | Source #2 | Source #3 |
-|---|---|---|---|
-|Création audiovisuelle | [source](https://strudel.cc/learn/hydra/) | [source](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf) ||
-| Enseignement | [source](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/) | [source](https://strudel.cc/workshop/getting-started/) | [source](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch) |
-| Projet Collaboratif | [source](https://zenodo.org/records/6767377) | [source](https://codeberg.org/munshkr/flok) ||
-| Performance | [source](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf) | [source](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview) ||
-
-
 ## Limites et enjeux
 
 Le live coding rencontre quatre limites et/ou enjeux : la latence, la lisibilité du code pour le public, la pérennité des outils et la place de l'IA dans la pratique.
 
 ### Latence
 
-Le son doit réagir aux modifications apportées au code, ce qui peut être affecté par une latence qui varie selon les systèmes d’exploitation. Plusieurs solutions dont l’une d’entre elle étant l’utilisation de SuperSonic qui exécute le moteur de SuperCollider dans le navigateur grâce à un fil audio dédié à haute priorité. L’absence d’installation (Strudel, Hydra) est pratique, mais peut jouer sur la stabilité. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
+Le son doit réagir aux modifications apportées au code, ce qui peut être affecté par une latence qui varie selon les systèmes d’exploitation. Plusieurs solutions dont l’une d’entre elle étant l’utilisation de SuperSonic qui exécute le moteur de SuperCollider dans le navigateur grâce à un fil audio dédié à haute priorité. L’absence d’installation (Strudel, Hydra) est pratique, mais peut jouer sur la stabilité. 
 
 ### Lisibilité
 
-Pour le public n’ayant aucune connaissance sur les pratiques, la projection de son écran lors de performances peut sembler anodine, mais c’est un principe fondateur et bien connu de la communauté : la collectif TOPLAP soutient que « L’obscurantisme est dangereux. Montrez-nous vos écrans. » *(« Obscurantism is dangerous. Show us your screens. »)*. [source](https://codeberg.org/toplap/awesome-livecoding)
+Pour le public n’ayant aucune connaissance sur les pratiques, la projection de son écran lors de performances peut sembler anodine, mais c’est un principe fondateur et bien connu de la communauté : la collectif TOPLAP soutient que « L’obscurantisme est dangereux. Montrez-nous vos écrans. » *(« Obscurantism is dangerous. Show us your screens. »)*. 
 
 ### Durabilité
 
-Les outils reposent souvent sur la communauté qui les maintient. Sans communauté, il peut être difficile de s’embarquer dans un projet marqué comme inactif. Il est donc important de vérifier l’état et la disponibilité des outils et ressources : la liste présente sur le répertoire « awesome-livecoding de TOPLAP » mentionne plusieurs projets comme étant inactifs, tels qu’Atomiix, Improviz et LiveCodeLab. [source](https://codeberg.org/toplap/awesome-livecoding)
+Les outils reposent souvent sur la communauté qui les maintient. Sans communauté, il peut être difficile de s’embarquer dans un projet marqué comme inactif. Il est donc important de vérifier l’état et la disponibilité des outils et ressources : la liste présente sur le répertoire « awesome-livecoding de TOPLAP » mentionne plusieurs projets comme étant inactifs, tels qu’Atomiix, Improviz et LiveCodeLab. 
 
 ### IA
 
-Un assistant peut générer rapidement et facilement du code ce qui peut aller contre l’esprit créatif des artistes et des développeurs. Bien que l’IA occupe une place importante aujourd’hui, Codeberg, où est hébergé le répertoire « awesome-livecoding de TOPLAP », restreint le contenu généré par des LLM. [source](https://codeberg.org/toplap/awesome-livecoding)
+Un assistant peut générer rapidement et facilement du code ce qui peut aller contre l’esprit créatif des artistes et des développeurs. Bien que l’IA occupe une place importante aujourd’hui, Codeberg, où est hébergé le répertoire « awesome-livecoding de TOPLAP », restreint le contenu généré par des LLM. 
 
 ## Conclusion
 
-Le live coding est une approche pédagogique fortement recommandée et utilisée dans l’apprentissage des sciences, de la technologie, de l'ingénierie et des mathématiques. Soutenue par des études pour son efficacité sur l’engagement et la compréhension, sa réussite dépend de son implémentation. Plusieurs modèles comme celui présenté (Je fais, Nous faisons, Vous faites) combinés au live coding et à des technologies interactives, sont indispensables, que ce soit pour l’enseignement individuel, pour de petits ou même de grands groupes. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
+Le live coding est une approche pédagogique fortement recommandée et utilisée dans l’apprentissage des sciences, de la technologie, de l'ingénierie et des mathématiques. Soutenue par des études pour son efficacité sur l’engagement et la compréhension, sa réussite dépend de son implémentation. Plusieurs modèles comme celui présenté (Je fais, Nous faisons, Vous faites) combinés au live coding et à des technologies interactives, sont indispensables, que ce soit pour l’enseignement individuel, pour de petits ou même de grands groupes. 
 
 De ce qui en est de la veille technologique, l’utilisation d’un LLM a permis d’avoir rapidement une vue d’ensemble sur les outils et l’évolution du live coding. Pour produire les notes de cours, l’utilisation des sources primaires comme le répertoire « awesome-livecoding de TOPLAP », la documentation officielle de Strudel et celle d’Hydra m’ont été utile. Le LLM m’a donc été utile pour repérer et obtenir des sources rapidement et donc de sauver du temps, mais la validation manuelle est restée une étape importante lors du processus de recherche surtout pour l’information relative à l’état des projets et aux détails techniques.
 
 ## Sources
 
-1. 
-2. 
-3. 
+1. [source](https://codeberg.org/toplap/awesome-livecoding#what-is-live-coding)
+2. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
+3. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding-computer-science/)
 4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+5. [source](https://strudel.cc/learn/strudel-vs-tidal)
+6. [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
+7. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md)
+8. [source](https://github.com/ojack/hydra-sync)
+9. [source](https://github.com/Gargaj/Bonzomatic)
+10. [source](http://sourceforge.net/projects/bonzomatic.mirror/)
+11. [source](https://derivative.ca/UserGuide/TouchDesigner)
+12. [source](https://cables.gl/docs/docs)
+13. [source](https://codeberg.org/toplap/awesome-livecoding#languages)
+14. [source](https://strudel.cc/learn/hydra/)
+15. [source](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf)
+16. [source](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/)
+17. [source](https://strudel.cc/workshop/getting-started/)
+18. [source](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch)
+19. [source](https://zenodo.org/records/6767377)
+20. [source](https://codeberg.org/munshkr/flok)
+21. [source](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf)
+22. [source](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview)
+23. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
+24. [source](https://codeberg.org/toplap/awesome-livecoding)
+25. 
