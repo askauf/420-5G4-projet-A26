@@ -16,15 +16,15 @@ Le live coding (aussi appelé « programmation à la volée », « programmation
 Le live coding est une méthode d’apprentissage où l’écriture et l’exécution du code se fait en temps réel qui a pris de l’ampleur dans les sciences, la technologie, l'ingénierie et les mathématiques, mais plus particulièrement en informatique. C’est une méthode d’apprentissage actif qui met de l’avant la résolution de problème, le débogage et le développement de pratiques itératives (élaborer, tester et perfectionner des projets) pour les étudiants. 
 
 Il a un fort impact sur l’apprentissage actif, car il permet d’observer le processus et pas seulement le résultat, particulièrement pour le débogage qui est souvent un volet moins maîtriser. Des études démontrent que le live coding :
-•	Favorise l’engagement des étudiants, permettant d’influencer leur participation aux séances.
-•	Soutient les processus de réflexion comme la résolution de problèmes et de raisonnement grâce à la visualisation d’élément lors de l’écriture du code.
-•	Offre des rétroactions immédiates, permettant l’adaptation des explications des enseignants (enseignement dynamique). 
+- Favorise l’engagement des étudiants, permettant d’influencer leur participation aux séances.
+- Soutient les processus de réflexion comme la résolution de problèmes et de raisonnement grâce à la visualisation d’élément lors de l’écriture du code.
+- Offre des rétroactions immédiates, permettant l’adaptation des explications des enseignants (enseignement dynamique). 
 
 Le live coding, étant une méthode d’enseignement active, démontre qu’il y a amélioration des performances et de la rétention de l’information comparativement aux méthodes d’enseignement passives.
 
 Le niveau d’efficacité n’est pas chose de constant lors de méthodes d’apprentissage de live coding, les études suggèrent que :
-•	Les personnes qui apprennent de façon active et visuel sont ceux qui en bénéficie le plus
-•	Tandis que ceux qui apprennent par réflexion peuvent avoir de la difficulté à suivre son rythme
+- Les personnes qui apprennent de façon active et visuel sont ceux qui en bénéficie le plus
+- Tandis que ceux qui apprennent par réflexion peuvent avoir de la difficulté à suivre son rythme
 
 Un modèle couramment utilisé dans le live coding en 3 étapes est :
 1.	Je fais, où l'enseignant présente le code et son raisonnement
@@ -77,9 +77,60 @@ stack(
 
 ## Concepts clés (expliquer en détails)
 
+*\*\*\*à compléter\*\*\**
+
 ## Audio
 
 ## Visuel
+
+### Tidal et Strudel
+
+Tidal et Strudel utilisent la même approche (des patterns qui se répètent de façon cyclique), mais ils n’ont pas la même architecture. Tidal est écrit en Haskell et passe par SuperDirt et SuperCollider pour produire du son (Haskell  SuperDirt  SuperCollider) tandis que Strudel est écrit en JavaScript et fonctionne seulement dans le navigateur. Strudel peut quand même communiquer avec SuperDirt si on en a de besoin.
+
+Les différences principales :
+- Effets : plusieurs effets de SuperDirt ont été reproduits dans Strudel grâce à l'API Web Audio
+- Échantillons (samples) : le sampler de Strudel ne fait qu'une partie que celui de SuperDirt et les sons sont chargés à partir de l’URL plutôt que depuis l'ordinateur
+- Tempo : 1 cycle par seconde dans Strudel correspond à 0,5625 cycle par seconde dans Tidal [source](https://strudel.cc/learn/strudel-vs-tidal)
+
+### Les autres outils
+
+- Sonic Pi : basé sur le langage de programmation Ruby, il est facile d’utilisation, de compréhension et d’enseignement 
+- ChucK : permet un contrôle précis du temps, il est utile pour la recherche et la création d’instruments
+- Orca : placement de lettres sur une grille 2D en remplacement de l’écriture du code, il envoie du MIDI ou de l’OSC vers un autre outil puisqu’il ne produit pas de son en tant que tel [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
+
+### Hydra
+
+Hydra est un synthétiseur vidéo et un environnement de programmation qui s’exécute directement dans le navigateur. Il est gratuit et open source permettant aux débutants et aux experts de l’utiliser librement. Hydra est écrit en JavaScript et compile le code en arrière-plan avec WebGL. Sa syntaxe est inspirée par la synthèse modulaire analogique, où la suite d’un ensemble de transformations donne un résultat visuel valide. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md) 
+
+Hydra utilise plusieurs tampons d'image (framebuffers) pour permettre de façon dynamique le mélange, la composition et la collaboration entre différents navigateurs afin de diffuser de visuels en temps réel (streaming). [source](https://github.com/ojack/hydra-sync)
+
+### Shaders GLSL
+
+#### Benzomatic
+
+Benzomatic est un outil de programmation permettant d’écrire un fragment/pixel shader en 2D pendant qu’il s’exécute en arrière-plan. [source](https://github.com/Gargaj/Bonzomatic)
+
+Sa plateforme permet l’écriture et la visualisation de shaders en temps réel afin de permettre aux artistes et aux développeurs de créer des visuels captivants. Il supporte aussi plusieurs langages et plateformes de shading ce qui en fait un outil polyvalent. 
+
+Bonzomatic comprend plusieurs fonctionnalités : 
+
+- L’édition et la visualisation de shaders en temps réel facilitant le live coding
+- Le support de plusieurs langages de shading, dont GLSL et HLSL
+- La compatibilité multiplateforme, fonctionnant sur Windows, macOS et Linux
+- L’interface utilisateur minimaliste, centrée sur le code et le rendu
+- L’intégration d’appareils MIDI permettant des performances interactives
+- Les paramètres de l’éditeur personnalisables, incluant la coloration syntaxique et les thèmes
+- La prise en charge de diverses résolutions et proportions s’adaptant à différents écrans
+- Le code open-source sous licence permissive favorisant les contributions de la communauté
+- Le soutient de la communauté active [source](http://sourceforge.net/projects/bonzomatic.mirror/)
+
+#### TouchDesigner
+
+TouchDesigner est un logiciel permettant la création d’applications interactives 2D et 3D. Lors de la création d’applications, il permet aux utilisateurs et/ou aux développeurs une grande liberté puisque le logiciel ne demande pas de programmer d’une façon « conventionnelle » et, repose sur son interface utilisateur et ses scripts légers. Aussi, puisque TouchDesigner n’est pas strictement orienté-objet, il permet d’expérimenter et de faire du prototypage rapidement. TouchDesigner fonctionne en combinant la création et la performance en direct afin de permettre de modifier un projet pendant qu’il est en cours d’exécution. [source](https://derivative.ca/UserGuide/TouchDesigner)
+
+### Cable.gl
+
+Cable.gl est un outil permettant de créer du contenu interactif avec une interface facile d’utilisation et un compte-rendu des résultats en temps réel, il permet un prototypage rapide et des ajustements immédiats. L’utilisation de Cable.gl est comparable à la faciliter de faire un sac de nœuds, il est très facile de créer un sac plein de nœuds par accident. Pour créer un visuel, la connexion à l’aide de câbles virtuels entre un ensemble d’opérateurs comme des fonctions mathématiques, des formes et du matériel est nécessaire. [source](https://cables.gl/docs/docs)
 
 ## Choisir un outil
 
@@ -98,7 +149,8 @@ Le bon outil dépend de trois choses : ce qu'on veut produire (son, image ou les
 | Visuel | TouchDesigner / Cables.gl (noeuds) | Application à installer (TouchDesigner), exécution dans le navigateur (Cables.gl) | Modérée | Artistes visuels, installations |
 | Audio / Visuel | Estuary / Flok | Aucune, exécution dans le navigateur | Variable (dépend des langages utilisés) | Groupes, ateliers, performances à distance |
 | Audio / Visuel | Gibber | Aucune, exécution dans le navigateur | Modérée | Étudiants |
-*VJs = Visual Jockeys
+
+**VJs = Visual Jockeys*
 
 ## Cas d'utilisation
 
@@ -122,11 +174,39 @@ Le live coding peut se trouver dans quatre cas d'utilisation : la création audi
 
 ## Limites et enjeux
 
+Le live coding rencontre quatre limites et/ou enjeux : la latence, la lisibilité du code pour le public, la pérennité des outils et la place de l'IA dans la pratique.
+
+### Latence
+
+Le son doit réagir aux modifications apportées au code, ce qui peut être affecté par une latence qui varie selon les systèmes d’exploitation. Plusieurs solutions dont l’une d’entre elle étant l’utilisation de SuperSonic qui exécute le moteur de SuperCollider dans le navigateur grâce à un fil audio dédié à haute priorité. L’absence d’installation (Strudel, Hydra) est pratique, mais peut jouer sur la stabilité. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
+
+### Lisibilité
+
+Pour le public n’ayant aucune connaissance sur les pratiques, la projection de son écran lors de performances peut sembler anodine, mais c’est un principe fondateur et bien connu de la communauté : la collectif TOPLAP soutient que « L’obscurantisme est dangereux. Montrez-nous vos écrans. » *(« Obscurantism is dangerous. Show us your screens. »)*. [source](https://codeberg.org/toplap/awesome-livecoding)
+
+### Durabilité
+
+Les outils reposent souvent sur la communauté qui les maintient. Sans communauté, il peut être difficile de s’embarquer dans un projet marqué comme inactif. Il est donc important de vérifier l’état et la disponibilité des outils et ressources : la liste présente sur le répertoire « awesome-livecoding de TOPLAP » mentionne plusieurs projets comme étant inactifs, tels qu’Atomiix, Improviz et LiveCodeLab. [source](https://codeberg.org/toplap/awesome-livecoding)
+
+### IA
+
+Un assistant peut générer rapidement et facilement du code ce qui peut aller contre l’esprit créatif des artistes et des développeurs. Bien que l’IA occupe une place importante aujourd’hui, Codeberg, où est hébergé le répertoire « awesome-livecoding de TOPLAP », restreint le contenu généré par des LLM. [source](https://codeberg.org/toplap/awesome-livecoding)
+
 ## Conclusion
 
-Le live coding est une approche pédagogique fortement recommandée et utilisée dans l’apprentissage des sciences, de la technologie, de l'ingénierie et des mathématiques. Soutenue par des études pour son efficacité sur l’engagement et la compréhension, sa réussite dépend de son implémentation. Plusieurs modèles comme celui présenté (Je fais, Nous faisons, Vous faites) combinés au live coding et à des technologies interactives, sont indispensables, que ce soit pour l’enseignement individuel, pour de petits ou même de grands groupes. 
-(https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
+Le live coding est une approche pédagogique fortement recommandée et utilisée dans l’apprentissage des sciences, de la technologie, de l'ingénierie et des mathématiques. Soutenue par des études pour son efficacité sur l’engagement et la compréhension, sa réussite dépend de son implémentation. Plusieurs modèles comme celui présenté (Je fais, Nous faisons, Vous faites) combinés au live coding et à des technologies interactives, sont indispensables, que ce soit pour l’enseignement individuel, pour de petits ou même de grands groupes. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
 
-+ Reprise de la veille technologie
+De ce qui en est de la veille technologique, l’utilisation d’un LLM a permis d’avoir rapidement une vue d’ensemble sur les outils et l’évolution du live coding. Pour produire les notes de cours, l’utilisation des sources primaires comme le répertoire « awesome-livecoding de TOPLAP », la documentation officielle de Strudel et celle d’Hydra m’ont été utile. Le LLM m’a donc été utile pour repérer et obtenir des sources rapidement et donc de sauver du temps, mais la validation manuelle est restée une étape importante lors du processus de recherche surtout pour l’information relative à l’état des projets et aux détails techniques.
 
-## Références
+## Sources
+
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
