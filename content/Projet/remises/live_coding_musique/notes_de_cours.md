@@ -189,7 +189,7 @@ Le live coding est une approche pédagogique fortement recommandée et utilisée
 
 De ce qui en est de la veille technologique, l’utilisation d’un LLM a permis d’avoir rapidement une vue d’ensemble sur les outils et l’évolution du live coding. Pour produire les notes de cours, l’utilisation des sources primaires comme le répertoire « awesome-livecoding de TOPLAP », la documentation officielle de Strudel et celle d’Hydra m’ont été utile. Le LLM m’a donc été utile pour repérer et obtenir des sources rapidement et donc de sauver du temps, mais la validation manuelle est restée une étape importante lors du processus de recherche surtout pour l’information relative à l’état des projets et aux détails techniques.
 
-## Sources
+## Sources (à modifier le nom de la source (ex.: titre de la page))
 
 1. [source](https://codeberg.org/toplap/awesome-livecoding#what-is-live-coding)
 2. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
