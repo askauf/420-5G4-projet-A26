@@ -103,8 +103,6 @@ stack(
 
 ## Audio
 
-## Visuel
-
 ### Tidal et Strudel
 
 Tidal et Strudel utilisent la même approche (des patterns qui se répètent de façon cyclique), mais ils n’ont pas la même architecture. Tidal est écrit en Haskell et passe par SuperDirt et SuperCollider pour produire du son (Haskell  SuperDirt  SuperCollider) tandis que Strudel est écrit en JavaScript et fonctionne seulement dans le navigateur. Strudel peut quand même communiquer avec SuperDirt si le besoin est présent.
@@ -119,6 +117,8 @@ Les différences principales :
 - Sonic Pi : basé sur le langage de programmation Ruby, il est facile d’utilisation, de compréhension et d’enseignement 
 - ChucK : permet un contrôle précis du temps, il est utile pour la recherche et la création d’instruments
 - Orca : placement de lettres sur une grille 2D en remplacement de l’écriture du code, il envoie du MIDI ou de l’OSC vers un autre outil puisqu’il ne produit pas de son en tant que tel 
+
+## Visuel
 
 ### Hydra
 
