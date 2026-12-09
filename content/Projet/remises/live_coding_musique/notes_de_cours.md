@@ -128,9 +128,9 @@ Hydra utilise plusieurs tampons d'image (framebuffers) pour permettre de façon 
 
 ### Shaders GLSL
 
-#### Benzomatic
+#### Bonzomatic
 
-Benzomatic est un outil de programmation permettant d’écrire un fragment/pixel shader en 2D pendant qu’il s’exécute en arrière-plan. 
+Bonzomatic est un outil de programmation permettant d’écrire un fragment/pixel shader en 2D pendant qu’il s’exécute en arrière-plan. 
 
 Sa plateforme permet l’écriture et la visualisation de shaders en temps réel afin de permettre aux artistes et aux développeurs de créer des visuels captivants. Il supporte aussi plusieurs langages et plateformes de shading ce qui en fait un outil polyvalent. 
 
