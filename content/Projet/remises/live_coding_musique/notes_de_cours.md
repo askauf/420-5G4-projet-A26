@@ -75,9 +75,31 @@ stack(
 )
 ```
 
-## Concepts clés (expliquer en détails)
+## Concepts clés 
 
-*\*\*\*à compléter\*\*\**
+### Code modifié pendant l'exécution
+- Réévaluer une ligne : modification et relancement des motifs pendant une performance
+-	Exécution continue : exécution du programme en boucle, ne s’arrête jamais (à moins qu’on en décide autrement)
+- Retour immédiat : changement actif dès le relancement du code ou de la ligne
+
+### Cycle
+- Boucle temporelle : cycle (unité de temps), se répète, n’impose pas de nombre 
+- Séquence comprimée dans un cycle : tous les éléments compris dans un cycle, plus il y a d’éléments moins longtemps sont-ils exécutés
+- Tempo : cycles par seconde, varie de 0.5 à 1, dépend de la version et de l’outil
+
+### Mini-notation *(abréviation de chaîne pour définir des motifs)*
+- Séquence : éléments séparés par des espaces et répartis de façon égale dans un cycle
+- Silence : ~ ou -, représente un temps où il y a absence de son 
+- Sous-séquence : [], regroupement de sons qui tient dans un temps, joue les sons plus rapidement 
+- Répétition et vitesse : * accélère l’exécution du son, ! le répète à la même vitesse
+- Alternance : < >, un élément par cycle
+- Parallèle : ,, exécute des séquences de façon simultanée
+
+### Motifs comme fonctions du temps
+- Motif = fonction : un motif est une fonction qui associe du temps à des événements, pas une liste déjà faites
+- Requête : questionnement dans un intervalle de temps (ex. : du cycle 0 au cycle 1)
+- Événements retournés : réponse correspondant à une liste d'événements, chacun a une valeur, un début et une fin 
+- Transformer et combiner : modification par l’utilisation de fonctions (fast, rev, stack) la requête et donne un nouveau résultat
 
 ## Audio
 
@@ -194,25 +216,27 @@ De ce qui en est de la veille technologique, l’utilisation d’un LLM a permis
 1. [source](https://codeberg.org/toplap/awesome-livecoding#what-is-live-coding)
 2. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
 3. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding-computer-science/)
-4. 
-5. [source](https://strudel.cc/learn/strudel-vs-tidal)
-6. [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
-7. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md)
-8. [source](https://github.com/ojack/hydra-sync)
-9. [source](https://github.com/Gargaj/Bonzomatic)
-10. [source](http://sourceforge.net/projects/bonzomatic.mirror/)
-11. [source](https://derivative.ca/UserGuide/TouchDesigner)
-12. [source](https://cables.gl/docs/docs)
-13. [source](https://codeberg.org/toplap/awesome-livecoding#languages)
-14. [source](https://strudel.cc/learn/hydra/)
-15. [source](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf)
-16. [source](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/)
-17. [source](https://strudel.cc/workshop/getting-started/)
-18. [source](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch)
-19. [source](https://zenodo.org/records/6767377)
-20. [source](https://codeberg.org/munshkr/flok)
-21. [source](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf)
-22. [source](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview)
-23. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
-24. [source](https://codeberg.org/toplap/awesome-livecoding)
-25. 
+4. [source](https://zenodo.org/records/849841/files/smc_2010_067.pdf)
+5. [source](https://strudel.cc/technical-manual/patterns/)
+6. [source](https://strudel.cc/workshop/first-sounds)
+7. [source](https://tidalcycles.org/docs/reference/mini_notation/)
+8. [source](https://strudel.cc/learn/strudel-vs-tidal)
+9. [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
+10. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md)
+11. [source](https://github.com/ojack/hydra-sync)
+12. [source](https://github.com/Gargaj/Bonzomatic)
+13. [source](http://sourceforge.net/projects/bonzomatic.mirror/)
+14. [source](https://derivative.ca/UserGuide/TouchDesigner)
+15. [source](https://cables.gl/docs/docs)
+16. [source](https://codeberg.org/toplap/awesome-livecoding#languages)
+17. [source](https://strudel.cc/learn/hydra/)
+18. [source](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf)
+19. [source](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/)
+20. [source](https://strudel.cc/workshop/getting-started/)
+21. [source](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch)
+22. [source](https://zenodo.org/records/6767377)
+23. [source](https://codeberg.org/munshkr/flok)
+24. [source](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf)
+25. [source](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview)
+26. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
+27. [source](https://codeberg.org/toplap/awesome-livecoding) 
