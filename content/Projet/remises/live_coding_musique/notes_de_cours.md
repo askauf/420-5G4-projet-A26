@@ -9,7 +9,7 @@ weight = 2
 
 ### Qu’est-ce que le live coding?
 
-Le live coding (aussi appelé « programmation à la volée », « programmation juste-à-temps » ou « programmation conversationnelle ») est une forme d’art et une technique de créativité centrée sur l’écriture de code source et de l’utilisation de la programmation interactive dans une façon dite « improvisée ». 
+Le live coding (aussi appelé « programmation à la volée », « programmation juste-à-temps » ou « programmation conversationnelle ») est une forme d’art et une technique de créativité centrée sur l’écriture de code source et de l’utilisation de la programmation interactive de façon dite « improvisée ». 
 
 ### Pourquoi s’y intéresser quand on est développeur?
 
@@ -23,16 +23,16 @@ Il a un fort impact sur l’apprentissage actif, car il permet d’observer le p
 Le live coding, étant une méthode d’enseignement active, démontre qu’il y a amélioration des performances et de la rétention de l’information comparativement aux méthodes d’enseignement passives.
 
 Le niveau d’efficacité n’est pas chose de constant lors de méthodes d’apprentissage de live coding, les études suggèrent que :
-- Les personnes qui apprennent de façon active et visuel sont ceux qui en bénéficie le plus
+- Les personnes qui apprennent de façon active et visuelle sont ceux qui en bénéficie le plus
 - Tandis que ceux qui apprennent par réflexion peuvent avoir de la difficulté à suivre son rythme
 
 Un modèle couramment utilisé dans le live coding en 3 étapes est :
 1.	Je fais, où l'enseignant présente le code et son raisonnement
 2.	Nous faisons, où on guide en les étudiants à coder
 3.	Vous faites, où la pratique se fait de façon autonome ou en petits groupes
-Ce modèle permet pour les étudiants de transitionner vers un mode d’apprentissage actif plutôt que de n’être que performatif. 
+Ce modèle permet pour les étudiants de passer d'un mode d’apprentissage actif plutôt que de n’être que performatif (passif). 
 
-En programmation, le live coding permet aux étudiants moins expérimentés de gagner plus de confiance en eux et en leurs compétences puisqu’ils peuvent voir que quiconque qui écrit du code ne l’a pas toujours du premier coup et que les erreurs sont inévitables. La possibilité d’essayer et de « jouer » avec de nouveaux environnements et outils est un atout pour les étudiants. 
+En programmation, le live coding permet aux étudiants moins expérimentés de gagner plus de confiance en eux et en leurs compétences puisqu’ils peuvent voir que quiconque qui écrit du code ne l’a pas toujours du premier coup et que les erreurs sont inévitables. La possibilité d’essayer et de « jouer » avec de nouveaux environnements et outils est un atout pour les étudiants afin qu’ils acquièrent de connaissances connexes. 
 
 ### Un exemple en quelques lignes de code?
 
@@ -88,7 +88,7 @@ stack(
 - Tempo : cycles par seconde, varie de 0.5 à 1, dépend de la version et de l’outil
 
 ### Mini-notation *(abréviation de chaîne pour définir des motifs)*
-- Séquence : éléments séparés par des espaces et répartis de façon égale dans un cycle
+- Séquence : éléments séparés par des espaces et répartits de façon égale dans un cycle
 - Silence : ~ ou -, représente un temps où il y a absence de son 
 - Sous-séquence : [], regroupement de sons qui tient dans un temps, joue les sons plus rapidement 
 - Répétition et vitesse : * accélère l’exécution du son, ! le répète à la même vitesse
@@ -107,7 +107,7 @@ stack(
 
 ### Tidal et Strudel
 
-Tidal et Strudel utilisent la même approche (des patterns qui se répètent de façon cyclique), mais ils n’ont pas la même architecture. Tidal est écrit en Haskell et passe par SuperDirt et SuperCollider pour produire du son (Haskell  SuperDirt  SuperCollider) tandis que Strudel est écrit en JavaScript et fonctionne seulement dans le navigateur. Strudel peut quand même communiquer avec SuperDirt si on en a de besoin.
+Tidal et Strudel utilisent la même approche (des patterns qui se répètent de façon cyclique), mais ils n’ont pas la même architecture. Tidal est écrit en Haskell et passe par SuperDirt et SuperCollider pour produire du son (Haskell  SuperDirt  SuperCollider) tandis que Strudel est écrit en JavaScript et fonctionne seulement dans le navigateur. Strudel peut quand même communiquer avec SuperDirt si le besoin est présent.
 
 Les différences principales :
 - Effets : plusieurs effets de SuperDirt ont été reproduits dans Strudel grâce à l'API Web Audio
@@ -211,32 +211,30 @@ Le live coding est une approche pédagogique fortement recommandée et utilisée
 
 De ce qui en est de la veille technologique, l’utilisation d’un LLM a permis d’avoir rapidement une vue d’ensemble sur les outils et l’évolution du live coding. Pour produire les notes de cours, l’utilisation des sources primaires comme le répertoire « awesome-livecoding de TOPLAP », la documentation officielle de Strudel et celle d’Hydra m’ont été utile. Le LLM m’a donc été utile pour repérer et obtenir des sources rapidement et donc de sauver du temps, mais la validation manuelle est restée une étape importante lors du processus de recherche surtout pour l’information relative à l’état des projets et aux détails techniques.
 
-## Sources (à modifier le nom de la source (ex.: titre de la page))
+## Sources
 
-1. [source](https://codeberg.org/toplap/awesome-livecoding#what-is-live-coding)
-2. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
-3. [source](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding-computer-science/)
-4. [source](https://zenodo.org/records/849841/files/smc_2010_067.pdf)
-5. [source](https://strudel.cc/technical-manual/patterns/)
-6. [source](https://strudel.cc/workshop/first-sounds)
-7. [source](https://tidalcycles.org/docs/reference/mini_notation/)
-8. [source](https://strudel.cc/learn/strudel-vs-tidal)
-9. [source](https://soniare.vercel.app/blog/live-coding-systems-comparison)
-10. [source](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md)
-11. [source](https://github.com/ojack/hydra-sync)
-12. [source](https://github.com/Gargaj/Bonzomatic)
-13. [source](http://sourceforge.net/projects/bonzomatic.mirror/)
-14. [source](https://derivative.ca/UserGuide/TouchDesigner)
-15. [source](https://cables.gl/docs/docs)
-16. [source](https://codeberg.org/toplap/awesome-livecoding#languages)
-17. [source](https://strudel.cc/learn/hydra/)
-18. [source](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf)
-19. [source](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/)
-20. [source](https://strudel.cc/workshop/getting-started/)
-21. [source](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch)
-22. [source](https://zenodo.org/records/6767377)
-23. [source](https://codeberg.org/munshkr/flok)
-24. [source](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf)
-25. [source](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview)
-26. [source](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
-27. [source](https://codeberg.org/toplap/awesome-livecoding) 
+1. [awesome-livecoding](https://codeberg.org/toplap/awesome-livecoding)
+2. [The Pedagogic Value of: Live Coding](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding/)
+3. [The Pedagogic value of Live Coding: Computer Science](https://www.teachingcollege.fse.manchester.ac.uk/the-pedagogic-value-of-live-coding-computer-science/)
+4. [Tidal - Pattern language for live coding music pattern](https://zenodo.org/records/849841/files/smc_2010_067.pdf)
+5. [Strudel - Patterns ](https://strudel.cc/technical-manual/patterns/)
+6. [Strudel - First sounds](https://strudel.cc/workshop/first-sounds)
+7. [Mini Notation](https://tidalcycles.org/docs/reference/mini_notation/)
+8. [Strudel - Comparing Strudel and Tidal](https://strudel.cc/learn/strudel-vs-tidal)
+9. [Live coding systems comparaison](https://soniare.vercel.app/blog/live-coding-systems-comparison)
+10. [Github - hydra-docs-v2 - What is Hydra?](https://github.com/hydra-synth/hydra-docs-v2/blob/a4743e8da01760dbf5182ae2cdaa40899c3d6d3f/content/_index.md)
+11. [Github - hydra-sync](https://github.com/ojack/hydra-sync)
+12. [Github - Bonzomatic](https://github.com/Gargaj/Bonzomatic)
+13. [Bonzomatic](http://sourceforge.net/projects/bonzomatic.mirror/)
+14. [TouchDesigner](https://derivative.ca/UserGuide/TouchDesigner)
+15. [cables.gl](https://cables.gl/docs/docs)
+16. [Strudel - Using Hydra inside Strudel](https://strudel.cc/learn/hydra/)
+17. [Gibber](https://sites.cs.ucsb.edu/~holl/pubs/Roberts-2014-MM.pdf)
+18. [Sonic Pi](https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/)
+19. [Strudel - Welcome page](https://strudel.cc/workshop/getting-started/)
+20. [Strudel - Approaches to from-scratch live coding](https://utcsheffield.github.io/makerclub-strudel/workshop/from-scratch)
+21. [Estuary](https://zenodo.org/records/6767377)
+22. [Flok](https://codeberg.org/munshkr/flok)
+23. [Algorave 10th anniversary](https://research.chalmers.se/publication/535526/file/535526_Fulltext.pdf)
+24. [Algorave 10th anniversary - Event](https://mixmag.net/feature/algorave-live-coding-musical-movement-10-years-interview)
+25. [w3c - Latency/Stability](https://www.w3.org/2021/03/media-production-workshop/talks/peter-salomonsen-webassembly-music.html)
